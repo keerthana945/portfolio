@@ -1,23 +1,30 @@
-# Keerthana's Portfolio
+# Keerthana Sapaliga — Portfolio
 
-A clean, responsive portfolio website showcasing my frontend development skills and projects.
+UI/UX Designer | Figma | React
 
-## About
-BCA student passionate about frontend development and UI/UX design, seeking entry-level opportunities to build user-focused web applications.
+I am a BCA graduate and currently pursuing my MCA at Manipal Academy of Higher Education (Online Manipal). I have completed the Google UX Design Professional Certificate and am seeking entry-level UI/UX, web design and product design opportunities.
 
-## Features
-- Responsive design
-- Clean black and white theme
-- Project showcase
-- Skills and experience sections
+**[View my current portfolio](https://work-with-a-view.lovable.app)**
 
-## Technologies Used
-- HTML5
-- CSS3
-- JavaScript
+## About this repository
+This is an earlier responsive portfolio website built to present my skills and projects in a clear, accessible layout. My current portfolio is linked above.
 
-## Live Demo
-Visit the live portfolio: [Your GitHub Pages URL will be here]
+## Featured projects
+- [Trendiva](https://github.com/keerthana945/trendivacos) — cosmetics e-commerce web experience.
+- [Daycheck](https://github.com/keerthana945/daycheck) — daily planning and habit-tracking app.
+- [Kestrowe Roofing](https://github.com/keerthana945/kestrowe-roofing-ui-ux) — roofing website and quote-request flow reference project.
+
+## Design goals
+- Make project information easy to scan.
+- Keep navigation straightforward and the layout responsive.
+- Use a clean visual hierarchy with readable typography.
+
+## Tools
+HTML5, CSS3, JavaScript, Figma and GitHub.
+
+## Learning focus
+Responsive layouts, visual hierarchy, usability, and presenting design decisions through project documentation.
 
 ## Contact
-Email: keerthanasapaliga@gmail.com
+- Email: keerthanasapaliga@gmail.com
+- Location: Karnataka, India
