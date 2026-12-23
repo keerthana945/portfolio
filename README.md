@@ -13,7 +13,6 @@ This is my responsive HTML/CSS portfolio website. Its content has been updated t
 ## Featured projects
 
 - **Kestrowe Roofing — Mobile Website & Quote Flow:** UI/UX design assignment exploring a mobile-first roofing services website, trust information, emergency contact shortcuts and a multi-step quote request flow. [Figma design](https://www.figma.com/design/SGdWQq5Qd0K2NNo5ap3SrD/Kestrowe-Keerthana?node-id=3-5&t=8XWkvqVZKYTsfvTI-1) · [Reference repository](https://github.com/keerthana945/kestrowe-roofing-ui-ux)
-- **Shared Budget & Savings App:** UX case study exploring household budgeting and group savings, from research and wireframes to Figma prototypes and usability testing.
 - **DayEase — Productivity & Planning:** Personal productivity planner concept with daily tasks, routines, habit tracking, progress and weekly planning. [Live app](https://dayease-1.ai.studio/) · [GitHub](https://github.com/keerthana945/daycheck)
 - **Trendiva:** Cosmetics e-commerce website with a React storefront, cart, checkout and MERN backend. [GitHub](https://github.com/keerthana945/trendivacos)
 - **TaskFlow:** MERN to-do list application with task creation, editing and deletion.
